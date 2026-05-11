@@ -1,0 +1,12 @@
+{
+  "extends": "../../packages/config/typescript/nest.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@tavern-forge/shared": ["../../packages/shared/src"],
+      "@tavern-forge/database": ["../../packages/database/src"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

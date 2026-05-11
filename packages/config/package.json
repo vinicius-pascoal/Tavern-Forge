@@ -1,0 +1,13 @@
+{
+  "name": "@tavern-forge/config",
+  "version": "0.1.0",
+  "private": true,
+  "exports": {
+    "./eslint/base": "./eslint/base.cjs",
+    "./prettier": "./prettier/index.cjs",
+    "./typescript/base": "./typescript/base.json",
+    "./typescript/library": "./typescript/library.json",
+    "./typescript/nest": "./typescript/nest.json",
+    "./typescript/next": "./typescript/next.json"
+  }
+}

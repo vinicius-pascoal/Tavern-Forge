@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: #f8f7f4;
+  --foreground: #191714;
+  --muted: #69635b;
+  --line: #ddd8cf;
+  --panel: #ffffff;
+  --accent: #b4332a;
+  --accent-strong: #7c1f19;
+  --gold: #bd8b2e;
+  --green: #2f7050;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

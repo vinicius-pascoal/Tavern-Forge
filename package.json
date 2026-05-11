@@ -1,0 +1,32 @@
+{
+  "name": "tavern-forge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,yml,yaml,css}\"",
+    "db:generate": "pnpm --filter @tavern-forge/database db:generate",
+    "db:migrate": "pnpm --filter @tavern-forge/database db:migrate",
+    "db:studio": "pnpm --filter @tavern-forge/database db:studio",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@next/eslint-plugin-next": "latest",
+    "eslint": "^9.0.0",
+    "prettier": "latest",
+    "turbo": "latest",
+    "typescript-eslint": "^8.0.0",
+    "typescript": "latest"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "packageManager": "pnpm@10.5.2"
+}
